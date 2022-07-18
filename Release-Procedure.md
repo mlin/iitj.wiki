@@ -11,6 +11,7 @@ Assume up-to-date local clones of alongside one another.
    cp -r ../iitj/build/mvn-repo/net/mlin/iitj/$IITJ_VERSION mvn-repo/net/mlin/iitj/
    git add mvn-repo/net/mlin/iitj/$IITJ_VERSION
    git commit -m $IITJ_VERSION
+   git push origin
    popd
    ```
 7. Publish docs:

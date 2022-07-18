@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.mlin",
+    "module": "iitj",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "iitj-0.0.2.jar",
+          "url": "iitj-0.0.2.jar",
+          "size": 38755,
+          "sha512": "a907b539183fc63cd8d7d5ab6f3b6612233a65090e8c97779c8a9ba51edc2def38ab1c69c35cbe76bc4ff5aaaa82f2296d10b9f9f3ccd86d1d0114296f2b9001",
+          "sha256": "e2660bff08e82d4d71ee64ee0a9751bdc5b47707f65487d941f27d5def9b0e07",
+          "sha1": "641ce050e1ead243fc2f07d447c13ff39d16125a",
+          "md5": "3eb882918c34808aca917a61b43799b8"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "iitj-0.0.2.jar",
+          "url": "iitj-0.0.2.jar",
+          "size": 38755,
+          "sha512": "a907b539183fc63cd8d7d5ab6f3b6612233a65090e8c97779c8a9ba51edc2def38ab1c69c35cbe76bc4ff5aaaa82f2296d10b9f9f3ccd86d1d0114296f2b9001",
+          "sha256": "e2660bff08e82d4d71ee64ee0a9751bdc5b47707f65487d941f27d5def9b0e07",
+          "sha1": "641ce050e1ead243fc2f07d447c13ff39d16125a",
+          "md5": "3eb882918c34808aca917a61b43799b8"
+        }
+      ]
+    }
+  ]
+}

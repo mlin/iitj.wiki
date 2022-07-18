@@ -5,10 +5,23 @@ Assume up-to-date local clones of alongside one another.
 3. `IITJ_VERSION=X.Y.Z`
 2. `git tag v$IITJ_VERSION && git push origin main --tags`
 3. `rm -rf build; gradle publish`
-4. ```
+4. Publish mvn-repo:
+   ```
    pushd ../iitj.wiki
    cp -r ../iitj/build/mvn-repo/net/mlin/iitj/$IITJ_VERSION mvn-repo/net/mlin/iitj/
    git add mvn-repo/net/mlin/iitj/$IITJ_VERSION
-   git commit "$IITJ_VERSION"
+   git commit -m $IITJ_VERSION
    popd
+   ```
+5. Publish docs:
+   ```
+   gradle docs
+   cp -r build/docs/javadoc /tmp/iitj-${IITJ_VERSION}-docs
+   git checkout gh-pages
+   cp -r /tmp/iitj-${IITJ_VERSION}-docs javadoc/$IITJ_VERSION
+   unlink javadoc/latest; ln -s $IITJ_VERSION javadoc/latest
+   git add javadoc/$IITJ_VERSION javadoc/latest
+   git commit -m $IITJ_VERSION
+   git push origin gh-pages
+   git checkout main
    ```
